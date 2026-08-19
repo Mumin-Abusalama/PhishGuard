@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhishGuard Options</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #08111f;
+        color: #e5eefc;
+        font-family: Arial, sans-serif;
+      }
+      .card {
+        width: min(560px, calc(100% - 32px));
+        padding: 24px;
+        border-radius: 20px;
+        background: rgba(15, 23, 42, 0.92);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+      }
+      input, button {
+        width: 100%;
+        margin-top: 12px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid rgba(148, 163, 184, 0.25);
+        background: rgba(8, 17, 31, 0.8);
+        color: inherit;
+        box-sizing: border-box;
+      }
+      button {
+        background: #4ade80;
+        color: #04110a;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      p {
+        color: #9db0d0;
+      }
+      .status {
+        margin-top: 12px;
+        min-height: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>PhishGuard Options</h1>
+      <p>Set the backend URL used by the extension.</p>
+      <label for="backendUrl">Backend URL</label>
+      <input id="backendUrl" type="url" placeholder="http://127.0.0.1:8000" />
+      <button id="save">Save</button>
+      <div id="status" class="status"></div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>
